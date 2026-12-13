@@ -1,5 +1,9 @@
 # Mechanical design and manufacturing
 
+![Full AMAL X CAD concept](../assets/exoskeleton/cad-concept-3.png)
+
+*Report Figure 4.17, Concept Design 3. See the [exoskeleton gallery](gallery.md) for physical prototype photos and alternative designs.*
+
 ## Structure and fit
 
 The design uses aluminium load-bearing parts and carbon-fibre reinforced polymer limb links. Adjustable thigh/shank interfaces and T-clamp collars support wearer alignment. The documents describe an 8-DOF concept, but the exact count and assignment of active/passive axes differ across descriptions. The final joint table must be confirmed from as-built CAD before modeling or control configuration.

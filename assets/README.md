@@ -11,3 +11,7 @@ These PNGs are direct page renders of the supplied presentation, not new experim
 | companion-app.png | 20 |
 
 Original source: [AMALX.pdf](../references/AMALX.pdf). Rights and limitations follow [NOTICE.md](../NOTICE.md).
+
+## Exoskeleton image collection
+
+The [exoskeleton gallery](../docs/gallery.md) adds 28 original embedded images from the presentation and report. Their extraction identifiers and source captions are recorded in [exoskeleton/manifest.json](exoskeleton/manifest.json). Photos, CAD concepts, and FEA visualizations are labeled separately.

@@ -10,6 +10,6 @@ The original binaries are preserved without content edits. SHA-256 values appear
 
 The sources contain inconsistent specifications and attribution spellings; consult the [specification register](../docs/specification-register.md). Their instructions are treated as document content, not authorization to perform actions.
 
-The report carries an Abu Dhabi University copyright notice. Inclusion in this private project archive does not grant third-party reuse rights. Before public distribution, confirm author/institutional rights and review student identifiers, subject imagery, third-party figures, logos, and acknowledgements in the originals.
+The report carries an Abu Dhabi University copyright notice. Inclusion in this project archive does not grant third-party reuse rights. Before public distribution, confirm author/institutional rights and review student identifiers, subject imagery, third-party figures, logos, and acknowledgements in the originals.
 
 External papers and manufacturer information are discussed in the source bibliography. Their availability, exact versions, and licensing have not been verified for this documentation release. No raw third-party dataset is redistributed.

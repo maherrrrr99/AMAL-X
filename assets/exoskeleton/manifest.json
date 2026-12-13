@@ -1,0 +1,170 @@
+[
+  {
+    "file": "prototype-exhibition.jpeg",
+    "caption": "Assembled AMAL X prototype on its display stand.",
+    "group": "Prototype and fabrication",
+    "source": "AMALX.pdf, slide 3; embedded image slide03-image4.jpeg"
+  },
+  {
+    "file": "prototype-lab-view.jpeg",
+    "caption": "Assembled frame in the laboratory setup.",
+    "group": "Prototype and fabrication",
+    "source": "AMALX.pdf, slide 12; embedded image slide12-image2.jpeg"
+  },
+  {
+    "file": "prototype-test-station.jpeg",
+    "caption": "Exoskeleton at the perception and motor test station.",
+    "group": "Prototype and fabrication",
+    "source": "AMALX.pdf, slide 14; embedded image slide14-image1.jpeg"
+  },
+  {
+    "file": "prototype-frame-closeup.jpeg",
+    "caption": "Close view of the assembled frame and joint housings.",
+    "group": "Prototype and fabrication",
+    "source": "AMALX.pdf, slide 14; embedded image slide14-image2.jpeg"
+  },
+  {
+    "file": "prototype-integration.jpeg",
+    "caption": "Frame alongside the integration workstation.",
+    "group": "Prototype and fabrication",
+    "source": "AMALX.pdf, slide 14; embedded image slide14-image4.jpeg"
+  },
+  {
+    "file": "fitting-joint-detail.jpeg",
+    "caption": "Joint and limb-link detail during supported frame fitting.",
+    "group": "Prototype and fabrication",
+    "source": "AMALX.pdf, slide 9; embedded image slide09-image1.jpeg"
+  },
+  {
+    "file": "fitting-full-frame.jpeg",
+    "caption": "Full-frame fitting view from the project presentation.",
+    "group": "Prototype and fabrication",
+    "source": "AMALX.pdf, slide 9; embedded image slide09-image6.jpeg"
+  },
+  {
+    "file": "fitting-knee-detail.jpeg",
+    "caption": "Knee-region closeup during fitting.",
+    "group": "Prototype and fabrication",
+    "source": "AMALX.pdf, slide 9; embedded image slide09-image7.jpeg"
+  },
+  {
+    "file": "workshop-assembly.jpeg",
+    "caption": "Workshop handling and assembly of a frame component.",
+    "group": "Prototype and fabrication",
+    "source": "AMALX.pdf, slide 7; embedded image slide07-image5.jpeg"
+  },
+  {
+    "file": "workshop-machining.jpeg",
+    "caption": "Machining operation shown in the fabrication section.",
+    "group": "Prototype and fabrication",
+    "source": "AMALX.pdf, slide 7; embedded image slide07-image6.jpeg"
+  },
+  {
+    "file": "cad-concept-1.png",
+    "caption": "Concept Design 1: front view with pin-adjustable links.",
+    "group": "CAD and mechanism concepts",
+    "source": "Capstone-2.docx, Figure 4.15; word/media/image45.png"
+  },
+  {
+    "file": "cad-concept-2.png",
+    "caption": "Concept Design 2: alternative full-frame arrangement.",
+    "group": "CAD and mechanism concepts",
+    "source": "Capstone-2.docx, Figure 4.16; word/media/image46.png"
+  },
+  {
+    "file": "cad-concept-3.png",
+    "caption": "Concept Design 3: full assembly with CFRP links and foot interfaces.",
+    "group": "CAD and mechanism concepts",
+    "source": "Capstone-2.docx, Figure 4.17; word/media/image47.png"
+  },
+  {
+    "file": "cad-t-clamp-links.png",
+    "caption": "T-clamp and carbon-fibre rod length-adjustment concept.",
+    "group": "CAD and mechanism concepts",
+    "source": "Capstone-2.docx, Figure 4.5; word/media/image36.png"
+  },
+  {
+    "file": "cad-back-link-pin-slot.png",
+    "caption": "Pin-in-slot hip-width adjustment concept.",
+    "group": "CAD and mechanism concepts",
+    "source": "Capstone-2.docx, Figure 4.7; word/media/image38.png"
+  },
+  {
+    "file": "cad-back-link-bolt-slot.png",
+    "caption": "Bolt-and-slot hip-width adjustment concept.",
+    "group": "CAD and mechanism concepts",
+    "source": "Capstone-2.docx, Figure 4.8; word/media/image39.png"
+  },
+  {
+    "file": "cad-back-link-grooves.png",
+    "caption": "Spring-loaded pin and groove back-link alternative.",
+    "group": "CAD and mechanism concepts",
+    "source": "Capstone-2.docx, Figure 4.9; word/media/image40.png"
+  },
+  {
+    "file": "cad-hip-joint.png",
+    "caption": "Two-DOF motor/joint arrangement explored in the report.",
+    "group": "CAD and mechanism concepts",
+    "source": "Capstone-2.docx, Figure 4.10; word/media/image41.png"
+  },
+  {
+    "file": "cad-ankle-torsion.png",
+    "caption": "Ankle concept using torsional spring compliance.",
+    "group": "CAD and mechanism concepts",
+    "source": "Capstone-2.docx, Figure 4.12; word/media/image43.png"
+  },
+  {
+    "file": "cad-ankle-linear-springs.png",
+    "caption": "Ankle concept using linear springs.",
+    "group": "CAD and mechanism concepts",
+    "source": "Capstone-2.docx, Figure 4.13; word/media/image44.png"
+  },
+  {
+    "file": "fea-mesh.png",
+    "caption": "Full-frame finite element mesh.",
+    "group": "Structural analysis views",
+    "source": "Capstone-2.docx, Figure 5.15; word/media/image62.png"
+  },
+  {
+    "file": "fea-load-setup.png",
+    "caption": "Applied-force configuration in the structural model.",
+    "group": "Structural analysis views",
+    "source": "Capstone-2.docx, Figure 5.18; word/media/image65.png"
+  },
+  {
+    "file": "fea-static-deformation.png",
+    "caption": "Static structural total-deformation visualization.",
+    "group": "Structural analysis views",
+    "source": "Capstone-2.docx, Figure 5.19; word/media/image66.png"
+  },
+  {
+    "file": "fea-von-mises.png",
+    "caption": "Equivalent von-Mises stress visualization.",
+    "group": "Structural analysis views",
+    "source": "Capstone-2.docx, Figure 5.20; word/media/image67.png"
+  },
+  {
+    "file": "fea-flat-foot-deformation.png",
+    "caption": "Flat-foot load case: total deformation.",
+    "group": "Structural analysis views",
+    "source": "Capstone-2.docx, Figure 5.24; word/media/image71.png"
+  },
+  {
+    "file": "fea-flat-foot-stress.png",
+    "caption": "Flat-foot load case: equivalent von-Mises stress.",
+    "group": "Structural analysis views",
+    "source": "Capstone-2.docx, Figure 5.25; word/media/image72.png"
+  },
+  {
+    "file": "fea-toe-off-deformation.png",
+    "caption": "Toe-off load case: total deformation.",
+    "group": "Structural analysis views",
+    "source": "Capstone-2.docx, Figure 5.28; word/media/image75.png"
+  },
+  {
+    "file": "fea-toe-off-stress.png",
+    "caption": "Toe-off load case: von-Mises stress.",
+    "group": "Structural analysis views",
+    "source": "Capstone-2.docx, Figure 5.29; word/media/image76.png"
+  }
+]

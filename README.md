@@ -7,15 +7,35 @@
 
 Mechanical design · Compliant actuation · ROS 2 · CAN · Terrain perception · Gait intelligence
 
-[Project overview](docs/project-overview.md) · [Architecture](docs/system-architecture.md) · [Results](docs/validation-and-results.md) · [Roadmap](ROADMAP.md) · [Source documents](references/README.md)
+[Photo gallery](docs/gallery.md) · [Project overview](docs/project-overview.md) · [Architecture](docs/system-architecture.md) · [Results](docs/validation-and-results.md) · [Roadmap](ROADMAP.md) · [Source documents](references/README.md)
 
 </div>
 
-![AMAL X project presentation](assets/project-overview.png)
+<table>
+<tr><th>Manufactured AMAL X prototype</th><th>Full exoskeleton CAD concept</th></tr>
+<tr>
+<td align="center"><img src="assets/exoskeleton/prototype-exhibition.jpeg" height="440" alt="Manufactured AMAL X exoskeleton on display"></td>
+<td align="center"><img src="assets/exoskeleton/cad-concept-3.png" height="440" alt="AMAL X full-frame CAD Concept Design 3"></td>
+</tr>
+</table>
+
+**[Explore 28 exoskeleton images →](docs/gallery.md)** — prototype photos, fitting closeups, workshop fabrication, CAD alternatives, joint mechanisms, and FEA views.
 
 AMAL X explores an adjustable, powered lower-limb exoskeleton for supervised stroke gait rehabilitation. The project combines a modular metal/carbon-fibre frame, CubeMars AK80-64 actuation, a series-elastic actuation concept, ROS 2/CAN control, depth-based terrain analysis, gait-phase and locomotion-intent models, and a clinician/patient companion application.
 
 This repository is a **documented engineering portfolio and project archive** assembled from the team's supplied report, presentation, and poster. It contains technical documentation and original reference documents. Executable control software, native CAD, trained weights, raw experiments, and the app source were not supplied and are not included. The reported performance below has not been reproduced from this repository.
+
+## A closer look at the exoskeleton
+
+| Laboratory prototype | Frame and joint detail | Supported fitting |
+| --- | --- | --- |
+| <img src="assets/exoskeleton/prototype-lab-view.jpeg" width="260" alt="AMAL X frame in the laboratory"> | <img src="assets/exoskeleton/prototype-frame-closeup.jpeg" width="260" alt="AMAL X frame and actuator closeup"> | <img src="assets/exoskeleton/fitting-full-frame.jpeg" width="260" alt="AMAL X full-frame fitting view"> |
+
+| Hip joint concept | Ankle compliance concept | Structural model |
+| --- | --- | --- |
+| <img src="assets/exoskeleton/cad-hip-joint.png" width="260" alt="Two-DOF joint concept"> | <img src="assets/exoskeleton/cad-ankle-linear-springs.png" width="260" alt="Linear-spring ankle concept"> | <img src="assets/exoskeleton/fea-von-mises.png" width="260" alt="Exoskeleton structural stress visualization"> |
+
+Photos are extracted from the Capstone II presentation; CAD/FEA images are extracted from the report. CAD alternatives and analysis views represent their documented design stages. [See all images and source captions](docs/gallery.md).
 
 ## Project at a glance
 
@@ -58,6 +78,7 @@ These are source-reported values, not independently verified measurements or cli
 
 | Document | Contents |
 | --- | --- |
+| [Exoskeleton gallery](docs/gallery.md) | 28 prototype, fitting, manufacturing, CAD, and FEA images |
 | [Project overview](docs/project-overview.md) | Problem, objectives, development phases, and scope |
 | [System architecture](docs/system-architecture.md) | Mechanical, control, perception, AI, and app interfaces |
 | [Mechanical design](docs/mechanical-design.md) | Materials, fit, SEA concept, manufacturing changes, and FEA |
@@ -78,7 +99,7 @@ git clone https://github.com/maherrrrr99/AMAL-X.git
 cd AMAL-X
 ```
 
-Open this README and follow the subsystem links. View the [presentation](references/AMALX.pdf), [poster](references/AMALX-Poster.pdf), and [full report](references/Capstone-2.docx) for the original material. GitHub authentication is required while the repository is private.
+Open this README and follow the subsystem links. View the [presentation](references/AMALX.pdf), [poster](references/AMALX-Poster.pdf), and [full report](references/Capstone-2.docx) for the original material. The repository is publicly accessible on GitHub.
 
 There is no build or hardware launch command in this documentation release. The [artifact inventory](docs/artifact-inventory.md) lists what is needed for a reproducible software release. A dependency-free documentation check is available:
 
