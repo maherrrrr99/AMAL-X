@@ -1,0 +1,22 @@
+name: Documentation correction
+description: Correct a source claim, specification, or attribution
+title: "[Docs] "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What needs correction?
+      description: Name the repository file and the affected statement.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Supporting evidence
+      description: Cite a source slide, report section, or versioned artifact. Do not include private records.
+    validations:
+      required: true
+  - type: textarea
+    id: resolution
+    attributes:
+      label: Proposed correction

@@ -1,0 +1,31 @@
+name: Engineering artifact or validation gap
+description: Propose a real source artifact or reproducibility improvement
+title: "[Engineering] "
+body:
+  - type: dropdown
+    id: subsystem
+    attributes:
+      label: Subsystem
+      options:
+        - Mechanical / CAD / FEA
+        - Electrical / power / CAN
+        - Control / simulation
+        - Perception
+        - AI / datasets
+        - Companion application
+        - Integrated validation
+    validations:
+      required: true
+  - type: textarea
+    id: gap
+    attributes:
+      label: Missing artifact or unresolved claim
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Proposed evidence and acceptance criteria
+      description: Include revision and measurement method. Keep sensitive data outside issues.
+    validations:
+      required: true

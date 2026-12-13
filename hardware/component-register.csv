@@ -1,0 +1,20 @@
+subsystem,component,quantity,status,source,notes
+Actuation,CubeMars AK80-64 KV80,unresolved,source-described,Report motor integration; presentation slides 5 and 11,Six versus eight actuators; confirm as-built joint map
+Frame,Aluminium 6061-T6,not supplied,design material,Report and poster,Presentation reports Al 6182 fabrication substitution
+Frame,Aluminium 6182,not supplied,reported fabrication material,Presentation slide 8,Temper and material certificate absent
+Frame,CFRP thigh and shank tubes,not supplied,source-described,Presentation slide 7,180 mm cut length reported
+Compliance,Tensile spring array SEA,not supplied,design and pending integration,Report SEA; presentation slide 23,Spring calibration and final assembly absent
+Compute,NVIDIA Jetson,not supplied,platform unresolved,Presentation slides 6 and 11; report,Orin and Xavier NX both named
+Compute,Raspberry Pi 4,not supplied,perception test platform described,Presentation slide 14,Confirm role relative to Jetson
+Perception,Intel RealSense D415,not supplied,source-described,Presentation slides 13 and 14,Calibration and recordings absent
+Perception,RPLidar A3,not supplied,electrical design item,Report electrical architecture,As-built inclusion unconfirmed
+Sensing,IMU modules,not supplied,source-described,Presentation slides 6 and 15,Physical count differs from model input configurations
+Sensing,EMG acquisition,not supplied,source-described,Presentation slides 6 and 15,Dataset channels are not a confirmed deployed sensor BOM
+Power,48 V lithium-ion battery pack,not supplied,rating unresolved,Report; presentation slide 11,120 Ah and runtime statements require reconciliation
+Power,Main fuse,not supplied,rating unresolved,Report and presentation slide 11,60 A versus 80 A
+Power,Actuator branch protection,not supplied,concept only,Report electrical architecture,10–15 A branches described; coordination unverified
+Power,48 V to 12 V isolated converter,not supplied,source-described,Report electrical architecture,As-built rating absent
+Power,12 V to 5 V converter,not supplied,rating unresolved,Report and presentation slide 11,3 A versus 8 A
+Safety,Emergency stop and contactor,not supplied,source-described,Report electrical architecture,Stop traces and restart behavior absent
+Communication,CAN interface and harness,not supplied,source-described,Report CAN topology,1 Mbps Classical CAN and two-end termination described
+Configuration,FTDI USB-UART adapter,not supplied,bench configuration tool,Report experimental testing,Used for individual motor identification/configuration

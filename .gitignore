@@ -1,0 +1,34 @@
+# Local environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+node_modules/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Credentials and local overrides
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Generated runtime/build output
+build/
+install/
+log/
+dist/
+
+# Large or sensitive research artifacts: release deliberately
+data/raw/
+data/private/
+*.bag
+*.mcap
+checkpoints/
+*.pt
+*.pth
+*.onnx
+*.engine
