@@ -124,9 +124,10 @@ python scripts/check_repository.py
 
 Developed at **Abu Dhabi University, College of Engineering**, as a Mechanical Engineering capstone project.
 
+- Maher N. Abo Abed
+- Abdel rahman Hassan
 - Helal S. Mandakar
 - Leen M. Shahrouri
-- Maher N. Abo Abed
 - Omar A. Alhammadi
 - Omar K. Yousef
 
