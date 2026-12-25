@@ -1,5 +1,7 @@
 # Terrain perception and foot-placement pipeline
 
+> Historical capstone scope: terrain perception is not established as an input to the experimentally evaluated [ViREx control/VR loop](virex-paper.md). The paper's tracking metrics do not validate terrain-adaptive walking.
+
 The supplied materials describe Intel RealSense D415 depth acquisition and a Point Cloud Library (PCL) pipeline. Candidate surfaces include flat ground, ramps, and stair treads. Output is a geometric candidate for the gait planner; clinical terrain-navigation capability has not been established.
 
 ## Four stages

@@ -1,5 +1,7 @@
 # AI models and evaluation
 
+> Historical capstone scope: the [ViREx manuscript](virex-paper.md) does not establish these models as components of its evaluated MATLAB/CAN/VR loop. Offline AI metrics below must not be presented as ViREx clinical or integrated-control results.
+
 The presentation reports two PyTorch models trained with an NVIDIA RTX 3050 / CUDA 11.8 environment. Architectures and results below are transcribed summaries from slides 15–19. No training source, model weights, raw predictions, or complete dataset citations were supplied.
 
 ## Task 1: gait-phase classification

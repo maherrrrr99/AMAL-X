@@ -1,5 +1,11 @@
 # Mechanical design and manufacturing
 
+## ViREx configuration described by the manuscript
+
+The ViREx manuscript reports six powered DOF: bilateral HAA, HFE and KFE, driven by six AK80-64 actuators. It reports a 14 kg Al 6182 / 3K T300 carbon-fibre structure, approximately 150-200 cm height adjustment and 30-45 cm hip width. These specify the paper's configuration, not every earlier concept. Table II gives mechanical ranges of HAA -5 to 20 degrees, HFE -5 to 100 degrees and KFE 0 to 120 degrees. The software knee lower limit differs and remains a clarification item, not a recommended setting.
+
+Section II-A.3 reports minimum static FOS 5.9 for an 80 kg loading basis and swing-phase transient von Mises stress of 19.6 MPa. Keep these distinct from earlier presentation values and material-substitution cases. The manuscript does not establish completed SEA integration. See the [ViREx summary](virex-paper.md) for PDF pages and limitations; the capstone design history follows.
+
 ![Full AMAL X CAD concept](../assets/exoskeleton/cad-concept-3.png)
 
 *Report Figure 4.17, Concept Design 3. See the [exoskeleton gallery](gallery.md) for physical prototype photos and alternative designs.*

@@ -1,5 +1,17 @@
 # Source documents
 
+## ViREx manuscript used for the current update
+
+**Title:** ViREx: Design and Experimental Validation of a VR-Integrated Lower-Limb Exoskeleton with Real-Time Motion Feedback.
+
+- Supplied filename: `ViREx_Conference_paper (1).pdf` (8 PDF pages).
+- SHA-256: `99c845af32f1fc34c13f8d84aa446dd13d2e6923f2926de21a4e5bc81ad4758c`.
+- Repository coverage: [technical summary and page-level references](../docs/virex-paper.md), plus updates to the architecture, control, mechanics, validation and specification pages.
+- The PDF is **not redistributed** in this update. It is therefore not an entry in `SHA256SUMS.txt`, which verifies only repository-contained original binaries.
+- The manuscript identifies Maher N. Abo Abed and Abdelrahman Hassan as co-first authors. Acceptance, conference venue, publication date and DOI were not established by this file. Add a public manuscript/version link only after author and rights review.
+
+## Earlier capstone sources
+
 | Repository file | Supplied filename | Description |
 | --- | --- | --- |
 | [AMALX.pdf](AMALX.pdf) | AMALX.pdf | 24-slide Capstone II presentation; principal later-stage narrative |

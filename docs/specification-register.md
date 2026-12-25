@@ -1,5 +1,23 @@
 # Specification differences and resolution register
 
+## ViREx-stage reconciliation
+
+The supplied manuscript describes a specific later test configuration. Its figures are attributed to that configuration, not applied retroactively to every capstone source. See the [paper summary](virex-paper.md).
+
+| Topic | ViREx evidence | Treatment / remaining gap |
+| --- | --- | --- |
+| Powered joint map | Six AK80-64: HAA/HFE/KFE on each side (Table I, pp. 3-4) | Resolves the paper's configuration; does not rewrite earlier 8-DOF concepts |
+| Mass/material | 14 kg; Al 6182 and 3K T300 carbon fibre (Table I) | Paper-specific report; earlier approximately 13 kg and Al 6061-T6 claims retained historically |
+| Structural analysis | Static minimum FOS 5.9; transient swing stress 19.6 MPa (p. 4) | Native models, material temper and configuration-specific analysis still needed |
+| Compute and communication | MATLAB, Arduino/MCP2515, CAN; Unity/Quest 3 (pp. 4-6) | Not ROS 2/SocketCAN in the reported test; release source and deployment versions |
+| Timing | 39.02 Hz control and 29.8 Hz visualization (Table IV, p. 7) | Distinct from earlier >=100 Hz; control intervals do not validate stop latency |
+| Knee envelope | Mechanical KFE 0-120 degrees; software gait -5 to 70 degrees (p. 4) | Coordinate/limit discrepancy requires clarification; do not infer a safe command range |
+| Tested joints | Left HFE/KFE quantitatively evaluated; HAA excluded from automated gait | Bilateral/HAA performance remains future evaluation |
+| Human testing | Non-worn, manually supported; subject use not yet authorized for these tests | Do not infer powered wearing/clinical approval from earlier fitting images |
+| Publication | Supplied manuscript, named co-first authors | Acceptance, venue/date and DOI not established |
+
+Earlier source-comparison entries follow and remain applicable to their original configurations.
+
 The presentation supplies the later prototype narrative. It does not automatically resolve every conflicting technical value. Open entries below must be reconciled against as-built records.
 
 | ID | Topic | Values/descriptions in sources | Repository treatment | Evidence needed |

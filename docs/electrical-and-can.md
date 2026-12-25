@@ -1,5 +1,11 @@
 # Electrical architecture and CAN communication
 
+## ViREx communication update
+
+The supplied manuscript identifies a MATLAB-Arduino serial link at 500 kbps and an Arduino/MCP2515 CAN interface at 1 Mbps, using the CubeMars MIT protocol for six AK80-64 actuators. Embedded motor drivers execute impedance-style action; MATLAB generates references and processes feedback. This supersedes an assumption that the paper's test uses SocketCAN or a Jetson/Raspberry Pi controller. See the [ViREx summary](virex-paper.md), Section II-B of the manuscript (PDF pp. 4-6).
+
+The paper's reported 24-48 V actuator operating range does not resolve pack specification, fuse sizing, power distribution, runtime or independently validated stop behavior. Earlier electrical concepts and unresolved ratings below are retained as historical records, not an as-built ViREx schematic.
+
 ## Power domains described by the project
 
 ```mermaid

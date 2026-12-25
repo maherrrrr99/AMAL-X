@@ -4,6 +4,8 @@ This roadmap separates repository preparation from engineering work described as
 
 ## Documentation baseline
 
+- [x] Add a source-attributed ViREx manuscript summary and distinguish its non-worn tests from earlier capstone claims.
+
 - [x] Organize supplied project documents and visual previews.
 - [x] Document subsystem architecture and reported results.
 - [x] Register inconsistent specifications and missing artifacts.
@@ -12,6 +14,10 @@ This roadmap separates repository preparation from engineering work described as
 - [ ] Resolve publication rights and choose licensing by artifact type.
 
 ## Reproducible engineering release
+
+- [ ] Release the ViREx MATLAB/Arduino/Unity stack, exact calibration and hardware/software versions.
+- [ ] Release raw ViREx tracking/timing logs, telemetry exclusion counts and analysis scripts.
+- [ ] Clarify physical versus software knee limits and validate the command envelope.
 
 - [ ] Reconcile powered/passive joint map, motor count, and compute roles.
 - [ ] Release as-built CAD, drawings, BOM, schematics, and calibration.
@@ -23,6 +29,9 @@ This roadmap separates repository preparation from engineering work described as
 - [ ] Attach raw bench logs and configuration-specific validation records.
 
 ## Remaining prototype development
+
+- [ ] Extend ViREx quantitative tracking evaluation to both legs and HAA joints.
+- [ ] Evaluate longer-duration communication, latency and fault responses independently of rendering FPS.
 
 - [ ] Complete ankle assembly and SEA integration, as listed on presentation slide 23.
 - [ ] Calibrate joint sensing and SEA torque estimation.

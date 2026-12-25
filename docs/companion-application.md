@@ -1,5 +1,7 @@
 # Companion application
 
+> Historical capstone scope: this companion app is distinct from the Unity/Meta Quest 3 interface described in the [ViREx manuscript](virex-paper.md). The paper's physical-to-virtual tests do not establish integration of this React/Capacitor app.
+
 The presentation describes a React + Capacitor application targeting Android, with a WebSocket link to the exoskeleton's ROS 2/Jetson side. This is a functional description; app source, bridge implementation, screenshots as separate originals, and a deployable build were not provided.
 
 ## Views and functions

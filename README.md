@@ -5,7 +5,7 @@
 
 **A modular rehabilitation robotics project from Abu Dhabi University**
 
-Mechanical design · Compliant actuation · ROS 2 · CAN · Terrain perception · Gait intelligence
+Mechanical design · MATLAB/CAN control · Measured-state VR · Unity / Meta Quest 3 · Robotics research
 
 [Photo gallery](docs/gallery.md) · [Project overview](docs/project-overview.md) · [Architecture](docs/system-architecture.md) · [Results](docs/validation-and-results.md) · [Roadmap](ROADMAP.md) · [Source documents](references/README.md)
 
@@ -23,7 +23,23 @@ Mechanical design · Compliant actuation · ROS 2 · CAN · Terrain perception �
 
 AMAL X explores an adjustable, powered lower-limb exoskeleton for supervised stroke gait rehabilitation. The project combines a modular metal/carbon-fibre frame, CubeMars AK80-64 actuation, a series-elastic actuation concept, ROS 2/CAN control, depth-based terrain analysis, gait-phase and locomotion-intent models, and a clinician/patient companion application.
 
-This repository is a **documented engineering portfolio and project archive** assembled from the team's supplied report, presentation, and poster. It contains technical documentation and original reference documents. Executable control software, native CAD, trained weights, raw experiments, and the app source were not supplied and are not included. The reported performance below has not been reproduced from this repository.
+This repository is a **documented engineering portfolio and project archive** assembled from the team's supplied report, presentation, poster, and ViREx manuscript. It contains technical documentation and the original capstone reference documents. Executable control software, native CAD, trained weights, raw experiments, and the app source were not supplied and are not included. The reported performance below has not been reproduced from this repository.
+
+## ViREx: physical exoskeleton and VR integration
+
+The supplied manuscript, **ViREx: Design and Experimental Validation of a VR-Integrated Lower-Limb Exoskeleton with Real-Time Motion Feedback**, documents a six-actuator prototype and a MATLAB-Arduino-CAN control path linked to Unity and Meta Quest 3. The virtual model follows **measured physical joint feedback**, rather than a prerecorded animation; Quest controller inputs provide independent manual interaction with the two legs.
+
+| Manuscript result | Reported value | Scope |
+| --- | --- | --- |
+| Left hip tracking | RMSE 1.30 degrees; MAE 1.18 degrees; maximum error 2.76 degrees | Representative left-leg joint, non-worn physical test |
+| Left knee tracking | RMSE 1.82 degrees; MAE 1.48 degrees; maximum error 9.60 degrees | Representative left-leg joint; approximately 50 ms estimated lag |
+| Motor-control update rate | 39.02 Hz average, against a 40 Hz target | 60-second real-time test |
+| MATLAB-Unity visualization | 29.8 Hz, against a 30 Hz target | Unity rendering limited to 72 FPS |
+| Packet sequence gaps | None in the analyzed window (reported 0% loss) | Not a general reliability or end-to-end latency guarantee |
+
+**Validation boundary:** experiments used a manually supported, non-worn configuration. Quantitative tracking covers the left hip and knee, not every joint. Samples exceeding an absolute joint angle of 180 degrees were excluded as nonphysical telemetry artifacts. HAA joints are present but not included in automated gait trajectories. No powered human-worn or clinical outcome is established.
+
+Read the [ViREx technical summary](docs/virex-paper.md) for architecture, results, page references, authorship and unresolved differences. The manuscript names **Maher N. Abo Abed and Abdelrahman Hassan as co-first authors**. Acceptance, publication venue/date and DOI were not established by the supplied file. The PDF itself is not redistributed here.
 
 ## A closer look at the exoskeleton
 
@@ -42,14 +58,15 @@ Photos are extracted from the Capstone II presentation; CAD/FEA images are extra
 | Area | Documented project scope |
 | --- | --- |
 | Intended application | Supervised lower-limb mobility assistance and stroke gait rehabilitation |
-| Mechanical concept | 8-DOF lower-limb architecture; final powered/passive joint map requires reconciliation |
-| Structure | Adjustable aluminium and CFRP links; Al 6061-T6 design with Al 6182 fabrication substitution reported |
-| Actuation | CubeMars AK80-64; six-actuator electrical design versus eight actuators in the presentation design summary |
-| Control | ROS 2, ros2_control, CAN/SocketCAN, impedance control, simulation in Gazebo and RViz2 |
+| Mechanical concept | ViREx: six actuated DOF, three per leg (HAA, HFE, KFE); earlier capstone concepts described separately |
+| Structure | ViREx reports Al 6182 and 3K T300 carbon fibre, 14 kg total, 150-200 cm height fit and 30-45 cm hip width |
+| Actuation | ViREx: six CubeMars AK80-64 actuators; hip/knee gait control, HAA/back joints available for manual positioning |
+| Control | ViREx: MATLAB, Arduino/MCP2515, MIT-protocol CAN and embedded impedance control; ROS 2/Gazebo is the earlier documented stack |
+| VR interface | Unity measured-state model, UDP feedback, Meta Quest 3 PC-VR and independent left/right manual input |
 | Perception | Intel RealSense D415 and a four-stage PCL terrain pipeline |
 | AI | IMU gait-phase classification and EMG/IMU locomotion classification |
 | Application | React + Capacitor Android companion app described in the presentation |
-| Development stage | Manufactured frame, fitting and bench/subsystem work reported; complete ankle/SEA integration and clinical powered trials remain future work |
+| Development stage | Non-worn physical tracking and integrated VR tests reported in ViREx; integrated SEA and powered clinical trials are not established |
 
 ## What makes AMAL X distinctive
 
@@ -60,7 +77,9 @@ Photos are extracted from the Capstone II presentation; CAD/FEA images are extra
 - **Complementary AI tasks:** gait phase estimates when assistance is needed; locomotion class estimates the activity being performed.
 - **Rehabilitation interface:** therapist and patient views, telemetry, session controls, voice interaction, and a proposed composite rehabilitation score.
 
-## Reported highlights
+## Earlier capstone highlights
+
+These values belong to the earlier capstone sources. They must not be substituted for ViREx's measured timing or combined with it into a single validated configuration. Terrain AI, the companion app and SEA are not established as part of the ViREx experimental loop.
 
 These are source-reported values, not independently verified measurements or clinical outcomes. See the [evidence table](docs/validation-and-results.md) and [specification differences](docs/specification-register.md).
 
@@ -78,6 +97,7 @@ These are source-reported values, not independently verified measurements or cli
 
 | Document | Contents |
 | --- | --- |
+| [ViREx manuscript summary](docs/virex-paper.md) | Six-DOF prototype, MATLAB/CAN/VR architecture, experimental metrics and limitations |
 | [Exoskeleton gallery](docs/gallery.md) | 28 prototype, fitting, manufacturing, CAD, and FEA images |
 | [Project overview](docs/project-overview.md) | Problem, objectives, development phases, and scope |
 | [System architecture](docs/system-architecture.md) | Mechanical, control, perception, AI, and app interfaces |
@@ -113,8 +133,8 @@ python scripts/check_repository.py
 | --- | --- | --- |
 | Mechanical design and FEA | Design/analysis completed in Capstone I | Report and presentation; native files absent |
 | Fabrication and fitting | Frame manufacture, assembly, fitting, and corrections reported in Capstone II | Documentation and presentation figures |
-| Actuator control | Configuration and CAN bench/subsystem tests reported | No driver or firmware source |
-| Digital twin | ROS 2/Gazebo/RViz2 described | No URDF, meshes, launch files, or controller config |
+| Actuator control | ViREx reports physical left-hip/knee tracking and 39.02 Hz average motor-control rate | No MATLAB controller, Arduino firmware or raw logs |
+| Physical-virtual integration | ViREx reports measured-state Unity/Quest 3 interaction at 29.8 Hz; earlier ROS 2/Gazebo work remains historical | No Unity project, MATLAB UDP bridge, URDF or calibration files |
 | Perception | Terrain pipeline and testing described | No PCL source, recordings, or calibration |
 | AI | Offline LOSO results reported | No training scripts, checkpoints, or fold predictions |
 | Companion app | Features and integration described | No React/Capacitor source or deployable build |

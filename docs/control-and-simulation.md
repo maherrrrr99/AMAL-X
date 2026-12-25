@@ -1,5 +1,11 @@
 # Control and simulation
 
+## ViREx implementation update
+
+The supplied ViREx manuscript documents a MATLAB-Arduino/MCP2515-CAN controller and Unity/Meta Quest 3 interface, rather than the ROS 2 path described below. The embedded AK80-64 driver executes impedance-style action. Fourier hip/knee references use an 8 s cycle, 4 s bilateral offset and 4 s quintic startup transition; HAA is not included in automated gait. The measured motor-control mean rate is 39.02 Hz against a 40 Hz target in a 60 s non-worn test. Measured joint coordinates drive Unity over UDP at 29.8 Hz against a 30 Hz target. These are distinct from the earlier >=100 Hz poster claim. See the [paper summary](virex-paper.md) for source pages, physical tracking statistics, telemetry filtering and limitations.
+
+MATLAB/Arduino/Unity source, calibration and raw logs are not present. The sections below retain the earlier capstone ROS 2/simulation narrative and must not be read as the tested ViREx software deployment.
+
 ## Described software stack
 
 The materials describe ROS 2, ros2_control hardware abstraction, CAN actuator communication, MoveIt 2, Gazebo physics simulation, and RViz2 visualization. ROS 2 Humble is named in presentation slide 12. This repository records that project stack; it does not provide an installation or deployment guide because the implementation and dependency lockfiles were not supplied.

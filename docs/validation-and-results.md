@@ -1,5 +1,13 @@
 # Validation and reported results
 
+## ViREx preliminary physical and VR results
+
+The supplied manuscript adds manually supported **non-worn** physical tests. Representative left-hip and left-knee RMSE values are 1.30 and 1.82 degrees; maximum errors are 2.76 and 9.60 degrees. Reported tracking metrics exclude joint samples with absolute magnitude over 180 degrees as nonphysical telemetry artifacts. Quantitative results do not cover all six joints or powered human use.
+
+A 60 s real-time test reports 39.02 Hz motor control (40 Hz target), 25.59 ms median / 27.0 ms 95th percentile / 29.87 ms maximum control interval, and 29.8 Hz MATLAB-Unity updates (30 Hz target). No missing packet sequence numbers were found in the analyzed window. This does not establish universal zero packet loss, zero latency, or emergency-stop timing. The poster's >=100 Hz / <50 ms stop statements remain separate earlier claims.
+
+See the [ViREx results and limitations](virex-paper.md) for all metrics, PDF page references and reproduction gaps. Older evidence tables below remain capstone-source records. Historical frame fitting photographs are not evidence of authorized powered wearing trials for the paper.
+
 ## Evidence levels
 
 This archive distinguishes analysis, bench/subsystem tests, supported frame fitting, offline ML evaluation, and clinical evaluation. Evidence at one level does not establish success at another. None of the results below was independently reproduced while assembling this repository.

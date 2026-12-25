@@ -1,5 +1,11 @@
 # Artifact inventory and reproducibility status
 
+## ViREx documentation addition
+
+The [ViREx manuscript summary](virex-paper.md) adds source-attributed physical tracking and VR results. The supplied manuscript PDF is not redistributed. Its filename, page count and fingerprint are recorded in the [reference index](../references/README.md).
+
+Reproduction additionally requires the paper-version MATLAB gait controller/UDP bridge, Arduino/MCP2515 firmware, Unity/Quest project, GLB and pivot hierarchy, actuator zero/sign/ID mapping, software/hardware versions, raw tracking and timing logs, telemetry exclusion counts and metric-analysis scripts. A narrative experimental result is not a released software or data artifact.
+
 ## Included
 
 - Original presentation PDF, poster PDF, and Word report, renamed only for repository consistency.

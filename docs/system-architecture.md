@@ -1,5 +1,11 @@
 # System architecture
 
+## ViREx: experimentally evaluated architecture
+
+The supplied manuscript documents MATLAB high-level gait control, an Arduino/MCP2515 serial-to-CAN bridge, six CubeMars AK80-64 drivers and a measured-state Unity model viewed through Meta Quest 3 PC-VR. Feedback flows from the physical actuators through Arduino and MATLAB to Unity over UDP; Quest thumbstick commands return to the MATLAB control layer. HFE/KFE receive automated gait references; HAA/back joints are present for manual positioning. The quantitative tracking evaluation covers representative left-leg joints in a non-worn test.
+
+See the [ViREx summary](virex-paper.md) for the complete source-derived architecture and results. The earlier conceptual diagram below is retained as design history: it does not establish that IMU/EMG classification, terrain perception, ROS 2 and the companion app were integrated into the paper's experimental loop.
+
 The diagram summarizes the architecture described in the supplied materials. Arrows represent conceptual data/control flow; they are not a verified wiring diagram or an implemented ROS graph.
 
 ```mermaid
